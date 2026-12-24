@@ -1,0 +1,2 @@
+model,input_resolution,parameters,checkpoint_size_MB,GFLOPs_per_image,inference_latency_ms,peak_GPU_memory_MB,FLOPs_tool,FLOPs_note
+MobileViT-S,256x256,4940837,56.89,1.8552,9.397,483.5,fvcore,Estimated; unsupported operators may be omitted.

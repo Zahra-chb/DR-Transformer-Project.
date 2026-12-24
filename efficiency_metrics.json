@@ -1,0 +1,11 @@
+{
+    "model": "MobileViT-S",
+    "input_resolution": "256x256",
+    "parameters": 4940837,
+    "checkpoint_size_MB": 56.89,
+    "GFLOPs_per_image": 1.8552,
+    "inference_latency_ms": 9.397,
+    "peak_GPU_memory_MB": 483.5,
+    "FLOPs_tool": "fvcore",
+    "FLOPs_note": "Estimated; unsupported operators may be omitted."
+}

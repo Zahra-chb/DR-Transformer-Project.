@@ -1,0 +1,24 @@
+{
+    "dataset": "IDRiD Disease Grading - Testing Set",
+    "purpose": "External evaluation",
+    "number_of_images": 103,
+    "five_class_task": {
+        "classes": {
+            "0": "No DR",
+            "1": "Mild",
+            "2": "Moderate",
+            "3": "Severe",
+            "4": "Proliferative DR"
+        },
+        "checkpoint": "best_mobilevit_s.pth"
+    },
+    "binary_task": {
+        "class_mapping": {
+            "0": "Non-referable (grades 0 and 1)",
+            "1": "Referable (grades 2, 3 and 4)"
+        },
+        "checkpoint": "best_mobilevit_binary.pth"
+    },
+    "evaluation_rule": "External test data used only for evaluation; no training or threshold tuning on IDRiD",
+    "random_seed": 42
+}

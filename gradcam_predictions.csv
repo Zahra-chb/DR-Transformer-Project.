@@ -1,0 +1,7 @@
+image,true,predicted,correct
+1,Severe,Moderate,False
+2,No DR,No DR,True
+3,No DR,No DR,True
+4,Moderate,Moderate,True
+5,Moderate,Moderate,True
+6,No DR,No DR,True

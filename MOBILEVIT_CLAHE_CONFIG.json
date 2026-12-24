@@ -1,0 +1,26 @@
+{
+    "model": "MobileViT-S",
+    "task": "Five-class DR classification",
+    "preprocessing": "CLAHE in LAB color space",
+    "clahe": {
+        "clip_limit": 2.0,
+        "tile_grid_size": [
+            8,
+            8
+        ],
+        "applied_channel": "L"
+    },
+    "input_size": [
+        256,
+        256
+    ],
+    "epochs": 15,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "loss": "Weighted Cross Entropy",
+    "checkpoint_selection": "Best validation QWK",
+    "random_seed": 42,
+    "dataset": "APTOS 2019"
+}

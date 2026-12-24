@@ -1,0 +1,24 @@
+{
+    "model": "MobileViT-S",
+    "num_classes": 5,
+    "input_size": [
+        256,
+        256
+    ],
+    "pretrained": true,
+    "epochs": 15,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "loss": "Weighted Cross Entropy",
+    "batch_size": 16,
+    "random_seed": 42,
+    "checkpoint_selection": "Best validation QWK",
+    "dataset": "APTOS 2019",
+    "split_sizes": {
+        "train": 2516,
+        "validation": 541,
+        "test": 543
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "dataset": "IDRiD external testing set",
+    "number_of_images": 103,
+    "five_class": {
+        "accuracy": 0.3786407766990291,
+        "macro_f1": 0.29481818181818176,
+        "qwk": 0.5218523550724636,
+        "classification_report": {
+            "0": {
+                "precision": 0.6666666666666666,
+                "recall": 0.4117647058823529,
+                "f1-score": 0.509090909090909,
+                "support": 34.0
+            },
+            "1": {
+                "precision": 0.07407407407407407,
+                "recall": 0.4,
+                "f1-score": 0.125,
+                "support": 5.0
+            },
+            "2": {
+                "precision": 0.4418604651162791,
+                "recall": 0.59375,
+                "f1-score": 0.5066666666666667,
+                "support": 32.0
+            },
+            "3": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 19.0
+            },
+            "4": {
+                "precision": 0.36363636363636365,
+                "recall": 0.3076923076923077,
+                "f1-score": 0.3333333333333333,
+                "support": 13.0
+            },
+            "accuracy": 0.3786407766990291,
+            "macro avg": {
+                "precision": 0.3092475138986767,
+                "recall": 0.34264140271493215,
+                "f1-score": 0.29481818181818176,
+                "support": 103.0
+            },
+            "weighted avg": {
+                "precision": 0.406833443184764,
+                "recall": 0.3786407766990291,
+                "f1-score": 0.3735995881141512,
+                "support": 103.0
+            }
+        }
+    },
+    "binary": {
+        "auroc": 0.8581730769230769,
+        "accuracy": 0.7961165048543689,
+        "precision": 0.8909090909090909,
+        "sensitivity": 0.765625,
+        "specificity": 0.8461538461538461,
+        "f1": 0.8235294117647058,
+        "macro_f1": 0.7910750507099391
+    }
+}
