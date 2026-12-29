@@ -1,0 +1,11 @@
+{
+    "model": "EfficientFormer-L1",
+    "total_parameters": 11396418,
+    "trainable_parameters": 11396418,
+    "checkpoint_size_mb": 130.81687831878662,
+    "total_inference_time_seconds": 59.06518829100014,
+    "average_batch16_time_per_image_ms": 108.77566904419915,
+    "throughput_images_per_second": 9.193232354136722,
+    "device": "Tesla T4",
+    "batch_size": 16
+}
