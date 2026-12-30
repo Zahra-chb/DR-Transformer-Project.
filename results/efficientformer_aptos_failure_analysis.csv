@@ -1,0 +1,15 @@
+Actual Class,Predicted Class,Number of Images
+Proliferative DR,Moderate,17
+Severe,Moderate,16
+Moderate,Severe,13
+Mild,Moderate,12
+Moderate,Mild,9
+Moderate,Proliferative DR,8
+Mild,No DR,6
+Proliferative DR,Severe,6
+Mild,Proliferative DR,4
+No DR,Moderate,3
+Severe,Proliferative DR,3
+No DR,Mild,1
+Mild,Severe,1
+Proliferative DR,Mild,1
